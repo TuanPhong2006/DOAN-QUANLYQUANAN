@@ -1,0 +1,67 @@
+C:\Users\Tuan Phong\OneDrive\Máy tính\C#\Đồ án\QuanLyCafe\obj\Debug\QuanLyQuanAn.csproj.AssemblyReference.cache
+C:\Users\Tuan Phong\OneDrive\Máy tính\C#\Đồ án\QuanLyCafe\obj\Debug\QuanLyQuanAn.csproj.GenerateResource.cache
+C:\Users\Tuan Phong\OneDrive\Máy tính\C#\Đồ án\QuanLyCafe\obj\Debug\QuanLyQuanAn.csproj.CoreCompileInputs.cache
+C:\Users\Tuan Phong\OneDrive\Máy tính\C#\Đồ án\QuanLyCafe\obj\Debug\QuanLyQuanAn.CaLam.resources
+C:\Users\Tuan Phong\OneDrive\Máy tính\C#\Đồ án\QuanLyCafe\obj\Debug\QuanLyQuanAn.Luong.resources
+C:\Users\Tuan Phong\OneDrive\Máy tính\C#\Đồ án\QuanLyCafe\obj\Debug\QuanLyQuanAn.NhanVien.resources
+C:\Users\Tuan Phong\OneDrive\Máy tính\C#\Đồ án\QuanLyCafe\obj\Debug\QuanLyQuanAn.Properties.Resources.resources
+C:\Users\Tuan Phong\OneDrive\Máy tính\C#\Đồ án\QuanLyCafe\obj\Debug\QuanLyQuanAn.DanhMuc.resources
+C:\Users\Tuan Phong\OneDrive\Máy tính\C#\Đồ án\QuanLyCafe\obj\Debug\QuanLyQuanAn.DangNhap.resources
+C:\Users\Tuan Phong\OneDrive\Máy tính\C#\Đồ án\QuanLyCafe\obj\Debug\QuanLyQuanAn.NhaCungCap.resources
+C:\Users\Tuan Phong\OneDrive\Máy tính\C#\Đồ án\QuanLyCafe\obj\Debug\QuanLyQuanAn.SanPham.resources
+C:\Users\Tuan Phong\OneDrive\Máy tính\C#\Đồ án\QuanLyCafe\obj\Debug\QuanLyQuanAn.ThongKeBanHang.resources
+C:\Users\Tuan Phong\OneDrive\Máy tính\C#\Đồ án\QuanLyCafe\obj\Debug\QuanLyQuanAn.PhieuXuat.resources
+C:\Users\Tuan Phong\OneDrive\Máy tính\C#\Đồ án\QuanLyCafe\obj\Debug\QuanLyQuanAn.PhieuNhap.resources
+C:\Users\Tuan Phong\OneDrive\Máy tính\C#\Đồ án\QuanLyCafe\obj\Debug\QuanLyQuanAn.ThongKeNhapHang.resources
+C:\Users\Tuan Phong\OneDrive\Máy tính\C#\Đồ án\QuanLyCafe\bin\Debug\QuanLyQuanAn.exe.config
+C:\Users\Tuan Phong\OneDrive\Máy tính\C#\Đồ án\QuanLyCafe\bin\Debug\QuanLyQuanAn.exe
+C:\Users\Tuan Phong\OneDrive\Máy tính\C#\Đồ án\QuanLyCafe\bin\Debug\QuanLyQuanAn.pdb
+C:\Users\Tuan Phong\OneDrive\Máy tính\C#\Đồ án\QuanLyCafe\obj\Debug\QuanLyQuanAn.MainAdmin.resources
+C:\Users\Tuan Phong\OneDrive\Máy tính\C#\Đồ án\QuanLyCafe\obj\Debug\QuanLyQuanAn.MainNhanVien.resources
+C:\Users\Tuan Phong\OneDrive\Máy tính\C#\Đồ án\QuanLyCafe\obj\Debug\QuanLyQuanAn.exe
+C:\Users\Tuan Phong\OneDrive\Máy tính\C#\Đồ án\QuanLyCafe\obj\Debug\QuanLyQuanAn.pdb
+C:\Users\Tuan Phong\OneDrive\Máy tính\C#\Đồ án\QuanLyQuanAn\bin\Debug\QuanLyQuanAn.exe.config
+C:\Users\Tuan Phong\OneDrive\Máy tính\C#\Đồ án\QuanLyQuanAn\bin\Debug\QuanLyQuanAn.exe
+C:\Users\Tuan Phong\OneDrive\Máy tính\C#\Đồ án\QuanLyQuanAn\bin\Debug\QuanLyQuanAn.pdb
+C:\Users\Tuan Phong\OneDrive\Máy tính\C#\Đồ án\QuanLyQuanAn\obj\Debug\QuanLyQuanAn.csproj.AssemblyReference.cache
+C:\Users\Tuan Phong\OneDrive\Máy tính\C#\Đồ án\QuanLyQuanAn\obj\Debug\QuanLyQuanAn.CaLam.resources
+C:\Users\Tuan Phong\OneDrive\Máy tính\C#\Đồ án\QuanLyQuanAn\obj\Debug\QuanLyQuanAn.DanhMuc.resources
+C:\Users\Tuan Phong\OneDrive\Máy tính\C#\Đồ án\QuanLyQuanAn\obj\Debug\QuanLyQuanAn.DangNhap.resources
+C:\Users\Tuan Phong\OneDrive\Máy tính\C#\Đồ án\QuanLyQuanAn\obj\Debug\QuanLyQuanAn.Luong.resources
+C:\Users\Tuan Phong\OneDrive\Máy tính\C#\Đồ án\QuanLyQuanAn\obj\Debug\QuanLyQuanAn.NhaCungCap.resources
+C:\Users\Tuan Phong\OneDrive\Máy tính\C#\Đồ án\QuanLyQuanAn\obj\Debug\QuanLyQuanAn.MainAdmin.resources
+C:\Users\Tuan Phong\OneDrive\Máy tính\C#\Đồ án\QuanLyQuanAn\obj\Debug\QuanLyQuanAn.MainNhanVien.resources
+C:\Users\Tuan Phong\OneDrive\Máy tính\C#\Đồ án\QuanLyQuanAn\obj\Debug\QuanLyQuanAn.SanPham.resources
+C:\Users\Tuan Phong\OneDrive\Máy tính\C#\Đồ án\QuanLyQuanAn\obj\Debug\QuanLyQuanAn.ThongKeBanHang.resources
+C:\Users\Tuan Phong\OneDrive\Máy tính\C#\Đồ án\QuanLyQuanAn\obj\Debug\QuanLyQuanAn.PhieuXuat.resources
+C:\Users\Tuan Phong\OneDrive\Máy tính\C#\Đồ án\QuanLyQuanAn\obj\Debug\QuanLyQuanAn.NhanVien.resources
+C:\Users\Tuan Phong\OneDrive\Máy tính\C#\Đồ án\QuanLyQuanAn\obj\Debug\QuanLyQuanAn.PhieuNhap.resources
+C:\Users\Tuan Phong\OneDrive\Máy tính\C#\Đồ án\QuanLyQuanAn\obj\Debug\QuanLyQuanAn.Properties.Resources.resources
+C:\Users\Tuan Phong\OneDrive\Máy tính\C#\Đồ án\QuanLyQuanAn\obj\Debug\QuanLyQuanAn.ThongKeNhapHang.resources
+C:\Users\Tuan Phong\OneDrive\Máy tính\C#\Đồ án\QuanLyQuanAn\obj\Debug\QuanLyQuanAn.csproj.GenerateResource.cache
+C:\Users\Tuan Phong\OneDrive\Máy tính\C#\Đồ án\QuanLyQuanAn\obj\Debug\QuanLyQuanAn.csproj.CoreCompileInputs.cache
+C:\Users\Tuan Phong\OneDrive\Máy tính\C#\Đồ án\QuanLyQuanAn\obj\Debug\QuanLyQuanAn.exe
+C:\Users\Tuan Phong\OneDrive\Máy tính\C#\Đồ án\QuanLyQuanAn\obj\Debug\QuanLyQuanAn.pdb
+C:\Users\Tuan Phong\Downloads\Đồ án\QuanLyQuanAn\bin\Debug\QuanLyQuanAn.exe.config
+C:\Users\Tuan Phong\Downloads\Đồ án\QuanLyQuanAn\bin\Debug\QuanLyQuanAn.exe
+C:\Users\Tuan Phong\Downloads\Đồ án\QuanLyQuanAn\bin\Debug\QuanLyQuanAn.pdb
+C:\Users\Tuan Phong\Downloads\Đồ án\QuanLyQuanAn\obj\Debug\QuanLyQuanAn.csproj.AssemblyReference.cache
+C:\Users\Tuan Phong\Downloads\Đồ án\QuanLyQuanAn\obj\Debug\QuanLyQuanAn.CaLam.resources
+C:\Users\Tuan Phong\Downloads\Đồ án\QuanLyQuanAn\obj\Debug\QuanLyQuanAn.DanhMuc.resources
+C:\Users\Tuan Phong\Downloads\Đồ án\QuanLyQuanAn\obj\Debug\QuanLyQuanAn.DangNhap.resources
+C:\Users\Tuan Phong\Downloads\Đồ án\QuanLyQuanAn\obj\Debug\QuanLyQuanAn.Luong.resources
+C:\Users\Tuan Phong\Downloads\Đồ án\QuanLyQuanAn\obj\Debug\QuanLyQuanAn.NhaCungCap.resources
+C:\Users\Tuan Phong\Downloads\Đồ án\QuanLyQuanAn\obj\Debug\QuanLyQuanAn.MainAdmin.resources
+C:\Users\Tuan Phong\Downloads\Đồ án\QuanLyQuanAn\obj\Debug\QuanLyQuanAn.MainNhanVien.resources
+C:\Users\Tuan Phong\Downloads\Đồ án\QuanLyQuanAn\obj\Debug\QuanLyQuanAn.SanPham.resources
+C:\Users\Tuan Phong\Downloads\Đồ án\QuanLyQuanAn\obj\Debug\QuanLyQuanAn.ThongKeBanHang.resources
+C:\Users\Tuan Phong\Downloads\Đồ án\QuanLyQuanAn\obj\Debug\QuanLyQuanAn.PhieuXuat.resources
+C:\Users\Tuan Phong\Downloads\Đồ án\QuanLyQuanAn\obj\Debug\QuanLyQuanAn.NhanVien.resources
+C:\Users\Tuan Phong\Downloads\Đồ án\QuanLyQuanAn\obj\Debug\QuanLyQuanAn.PhieuNhap.resources
+C:\Users\Tuan Phong\Downloads\Đồ án\QuanLyQuanAn\obj\Debug\QuanLyQuanAn.Properties.Resources.resources
+C:\Users\Tuan Phong\Downloads\Đồ án\QuanLyQuanAn\obj\Debug\QuanLyQuanAn.ThongKeNhapHang.resources
+C:\Users\Tuan Phong\Downloads\Đồ án\QuanLyQuanAn\obj\Debug\QuanLyQuanAn.csproj.GenerateResource.cache
+C:\Users\Tuan Phong\Downloads\Đồ án\QuanLyQuanAn\obj\Debug\QuanLyQuanAn.csproj.CoreCompileInputs.cache
+C:\Users\Tuan Phong\Downloads\Đồ án\QuanLyQuanAn\obj\Debug\QuanLyQuanAn.exe
+C:\Users\Tuan Phong\Downloads\Đồ án\QuanLyQuanAn\obj\Debug\QuanLyQuanAn.pdb
+C:\Users\Tuan Phong\OneDrive\Máy tính\C#\Đồ án\QuanLyQuanAn\obj\Debug\QuanLyQuanAn.LichLamViec.resources

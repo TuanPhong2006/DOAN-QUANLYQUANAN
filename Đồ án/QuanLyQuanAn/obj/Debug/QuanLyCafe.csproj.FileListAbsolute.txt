@@ -1,0 +1,33 @@
+C:\Users\TUAN HUNG\OneDrive\Desktop\Đồ án\QuanLyCafe\bin\Debug\QuanLyCafe.exe.config
+C:\Users\TUAN HUNG\OneDrive\Desktop\Đồ án\QuanLyCafe\bin\Debug\QuanLyCafe.exe
+C:\Users\TUAN HUNG\OneDrive\Desktop\Đồ án\QuanLyCafe\bin\Debug\QuanLyCafe.pdb
+C:\Users\TUAN HUNG\OneDrive\Desktop\Đồ án\QuanLyCafe\obj\Debug\QuanLyCafe.csproj.AssemblyReference.cache
+C:\Users\TUAN HUNG\OneDrive\Desktop\Đồ án\QuanLyCafe\obj\Debug\QuanLyCafe.Properties.Resources.resources
+C:\Users\TUAN HUNG\OneDrive\Desktop\Đồ án\QuanLyCafe\obj\Debug\QuanLyCafe.csproj.GenerateResource.cache
+C:\Users\TUAN HUNG\OneDrive\Desktop\Đồ án\QuanLyCafe\obj\Debug\QuanLyCafe.csproj.CoreCompileInputs.cache
+C:\Users\TUAN HUNG\OneDrive\Desktop\Đồ án\QuanLyCafe\obj\Debug\QuanLyCafe.exe
+C:\Users\TUAN HUNG\OneDrive\Desktop\Đồ án\QuanLyCafe\obj\Debug\QuanLyCafe.pdb
+C:\Users\TUAN HUNG\OneDrive\Desktop\Đồ án\QuanLyCafe\obj\Debug\QuanLyCafe.GoiMon.resources
+C:\Users\TUAN HUNG\OneDrive\Desktop\Đồ án\QuanLyCafe\obj\Debug\QuanLyCafe.NhanVien.resources
+C:\Users\Tuan Phong\OneDrive\Máy tính\C#\Đồ án\QuanLyCafe\bin\Debug\QuanLyCafe.exe.config
+C:\Users\Tuan Phong\OneDrive\Máy tính\C#\Đồ án\QuanLyCafe\bin\Debug\QuanLyCafe.exe
+C:\Users\Tuan Phong\OneDrive\Máy tính\C#\Đồ án\QuanLyCafe\bin\Debug\QuanLyCafe.pdb
+C:\Users\Tuan Phong\OneDrive\Máy tính\C#\Đồ án\QuanLyCafe\obj\Debug\QuanLyCafe.csproj.AssemblyReference.cache
+C:\Users\Tuan Phong\OneDrive\Máy tính\C#\Đồ án\QuanLyCafe\obj\Debug\QuanLyCafe.NhanVien.resources
+C:\Users\Tuan Phong\OneDrive\Máy tính\C#\Đồ án\QuanLyCafe\obj\Debug\QuanLyCafe.Properties.Resources.resources
+C:\Users\Tuan Phong\OneDrive\Máy tính\C#\Đồ án\QuanLyCafe\obj\Debug\QuanLyCafe.csproj.GenerateResource.cache
+C:\Users\Tuan Phong\OneDrive\Máy tính\C#\Đồ án\QuanLyCafe\obj\Debug\QuanLyCafe.csproj.CoreCompileInputs.cache
+C:\Users\Tuan Phong\OneDrive\Máy tính\C#\Đồ án\QuanLyCafe\obj\Debug\QuanLyCafe.exe
+C:\Users\Tuan Phong\OneDrive\Máy tính\C#\Đồ án\QuanLyCafe\obj\Debug\QuanLyCafe.pdb
+C:\Users\Tuan Phong\OneDrive\Máy tính\C#\Đồ án\QuanLyCafe\obj\Debug\QuanLyCafe.PhieuNhap.resources
+C:\Users\Tuan Phong\OneDrive\Máy tính\C#\Đồ án\QuanLyCafe\obj\Debug\QuanLyCafe.ThongKeBanHang.resources
+C:\Users\Tuan Phong\OneDrive\Máy tính\C#\Đồ án\QuanLyCafe\obj\Debug\QuanLyCafe.CaLam.resources
+C:\Users\Tuan Phong\OneDrive\Máy tính\C#\Đồ án\QuanLyCafe\obj\Debug\QuanLyCafe.DangNhap.resources
+C:\Users\Tuan Phong\OneDrive\Máy tính\C#\Đồ án\QuanLyCafe\obj\Debug\QuanLyCafe.DanhMuc.resources
+C:\Users\Tuan Phong\OneDrive\Máy tính\C#\Đồ án\QuanLyCafe\obj\Debug\QuanLyCafe.MainNhanVien.resources
+C:\Users\Tuan Phong\OneDrive\Máy tính\C#\Đồ án\QuanLyCafe\obj\Debug\QuanLyCafe.MainAdmin.resources
+C:\Users\Tuan Phong\OneDrive\Máy tính\C#\Đồ án\QuanLyCafe\obj\Debug\QuanLyCafe.NhaCungCap.resources
+C:\Users\Tuan Phong\OneDrive\Máy tính\C#\Đồ án\QuanLyCafe\obj\Debug\QuanLyCafe.SanPham.resources
+C:\Users\Tuan Phong\OneDrive\Máy tính\C#\Đồ án\QuanLyCafe\obj\Debug\QuanLyCafe.ThongKeNhapHang.resources
+C:\Users\Tuan Phong\OneDrive\Máy tính\C#\Đồ án\QuanLyCafe\obj\Debug\QuanLyCafe.Luong.resources
+C:\Users\Tuan Phong\OneDrive\Máy tính\C#\Đồ án\QuanLyCafe\obj\Debug\QuanLyCafe.PhieuXuat.resources
